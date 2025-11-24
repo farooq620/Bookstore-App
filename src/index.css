@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+SC:ital,wght@0,100..900;1,100..900&family=Fredoka:wght@300..700&family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:wght@500&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+@import "tailwindcss";
+@plugin "daisyui";
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+}
+.custom-btn {
+  margin-top: -29px; /* adjust as needed */
+}
